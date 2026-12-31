@@ -18,9 +18,9 @@
   "devDependencies": {
     "@types/node": "^20.19.43",
     "builtin-modules": "^3.3.0",
-    "esbuild": "^0.24.0",
-    "obsidian": "^1.7.2",
+    "esbuild": "^0.28.2",
+    "obsidian": "^1.16.0",
     "typescript": "^5.6.3",
-    "vitest": "^2.1.4"
+    "vitest": "^5.1.2"
   }
 }
